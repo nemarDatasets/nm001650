@@ -1,2 +1,2 @@
 1.0.0 2026-12-15
-  - Initial BIDS conversion from Figshare version 4.
+  - Fix audit 40706bc: add DOI field 10.6084/m9.figshare.33173546.v4 to SourceDatasets, add exempt EthicsApprovals (no IRB sentence found, only consent), add mandatory 4-file derivatives/neuralreport, ensure README.md H1 verbatim, Version 1.0.0, .gitattributes derivatives line, License CC-BY-4.0

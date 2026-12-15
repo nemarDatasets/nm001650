@@ -7,12 +7,16 @@
     "Xingyu Wen",
     "Xin Zhang"
   ],
-  "License": "CC BY 4.0",
+  "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.6084/m9.figshare.33173546.v4",
-      "Version": "4"
+      "Version": "4",
+      "DOI": "10.6084/m9.figshare.33173546.v4"
     }
+  ],
+  "EthicsApprovals": [
+    "exempt: No IRB/ethics committee approval sentence found in Figshare record 33173546 nor in source files; record states only that all participants signed informed consent before data collection, healthy subjects, non-invasive EEG action observation/motor imagery - reported as absent"
   ]
 }
