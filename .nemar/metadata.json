@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zongchuan Yang": {
+      "orcid": "0009-0002-4963-0532"
+    },
+    "Xingyu Wen": {},
+    "Xin Zhang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.33173546.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001650",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001650",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions",
+  "license": "CC BY 4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.01 GB (233 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv"
+  ],
+  "description": "A raw EEG dataset recorded with 32 channels at 500 Hz while participants performed action-observation and motor-imagery tasks involving fine hand movements. It supports decoding of four-class fine hand movement intentions in a hybrid action observation and motor imagery brain-computer interface paradigm. This BIDS release converts a 30-participant, 239-recording subset of the original Figshare deposit into EDF files with sidecars and channel tables.",
+  "methods_description": "32-channel continuous EEG sampled at 500 Hz during action-observation and motor-imagery fine hand movement tasks. Recordings are stored as EDF files, with source filenames encoding participant, run, and para condition.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "action observation"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "hand movement"
+    },
+    {
+      "term": "movement intention decoding"
+    }
+  ],
+  "source_hash": "8d76592a077774358f4fb7865ac8e0ffd76b6acc237681056bc827b59d405f13"
+}
