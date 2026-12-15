@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions",
+  "description": "A 32-channel EEG dataset recorded at 500 Hz from 30 healthy participants performing a hybrid action observation and motor imagery task involving four classes of fine hand movements. Each participant completed 8 blocks of 20 trials, giving 4800 trials in total, stored as 239 EDF recordings. The dataset is intended for developing and benchmarking decoders of fine hand movement intention for brain-computer interfaces.",
+  "methods_description": "32-channel EEG was recorded at 500 Hz while participants performed action observation combined with motor imagery of fine hand movements. Each participant completed 8 runs (blocks) of 20 trials. All participants gave informed consent before data collection. Data are deposited as raw EDF files converted to BIDS, with no preprocessing.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zongchuan Yang": {
       "orcid": "0009-0002-4963-0532"
@@ -8,41 +13,6 @@
     "Xingyu Wen": {},
     "Xin Zhang": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.33173546.v4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001650",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001650",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions",
-  "license": "CC BY 4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "1.01 GB (233 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".json",
-    ".tsv"
-  ],
-  "description": "A raw EEG dataset recorded with 32 channels at 500 Hz while participants performed action-observation and motor-imagery tasks involving fine hand movements. It supports decoding of four-class fine hand movement intentions in a hybrid action observation and motor imagery brain-computer interface paradigm. This BIDS release converts a 30-participant, 239-recording subset of the original Figshare deposit into EDF files with sidecars and channel tables.",
-  "methods_description": "32-channel continuous EEG sampled at 500 Hz during action-observation and motor-imagery fine hand movement tasks. Recordings are stored as EDF files, with source filenames encoding participant, run, and para condition.",
   "keywords": [
     {
       "term": "EEG"
@@ -60,11 +30,39 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "hand movement"
-    },
-    {
-      "term": "movement intention decoding"
+      "term": "fine hand movement decoding"
     }
   ],
-  "source_hash": "8d76592a077774358f4fb7865ac8e0ffd76b6acc237681056bc827b59d405f13"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.33173546.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001650",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001650",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.01 GB (233 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "source_hash": "38c6d635bd903c1f74286b24f53d4181478273013c7b9f45e4927a522715eb9d"
 }
