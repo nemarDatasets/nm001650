@@ -1,0 +1,9 @@
+{
+  "dataset_id": "nm001650",
+  "dataset_title": "A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions",
+  "n_subjects": 30,
+  "recording_hours": 9.675277777777778,
+  "builder": "cure102-s5",
+  "source_doi": "10.6084/m9.figshare.33173546.v4",
+  "version": "1.0.0"
+}
