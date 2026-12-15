@@ -1,0 +1,18 @@
+{
+  "participant_id": {
+    "Description": "Source participant identifier"
+  },
+  "Age": {
+    "Description": "Age in years",
+    "Units": "years"
+  },
+  "Gender": {
+    "Description": "Source gender label"
+  },
+  "strong_hand": {
+    "Description": "Self-reported dominant hand"
+  },
+  "naive_bci": {
+    "Description": "Whether the participant was naive to BCI, as provided by the source"
+  }
+}

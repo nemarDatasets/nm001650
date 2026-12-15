@@ -1,0 +1,9 @@
+# A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions
+
+This is a raw EEG BIDS conversion of the 30-participant, 239-recording EEG subset in Figshare version 4 (https://doi.org/10.6084/m9.figshare.33173546.v4). The source describes 32-channel continuous EEG sampled at 500 Hz during action-observation and motor-imagery fine-hand-movement tasks. Source filenames encode participant, run, and para condition; the BIDS task label `motorimagery` follows the source EEG metadata, and run numbers preserve the source run numbers.
+
+The converted tree contains 239 EDF recordings, their BIDS EEG JSON sidecars, channel tables, source participant tables, and dataset metadata. The source event archive (`soucedata_events.zip`) and source archive files (`sourcedata.zip`, `code.zip`) were not converted; therefore this tree does not claim source event annotations or code. The source recording `edffile/sub-10/Sub10-05-para1-AOBCI-eeg.edf` was omitted because it is byte-identical to `edffile/sub-10/Sub10-04-para2-AOBCI-eeg.edf`; this avoids shipping a duplicate recording. No participant speech audio was included. The source `channels.tsv` contained an unreadable units glyph; channel units are recorded as `n/a` rather than inferred.
+
+The source record states that participants signed informed consent, but no approving committee/IRB statement or truthful exemption was found in the record materials used here; no `EthicsApprovals` field is included. EDF fixed-header day-level dates were replaced with neutral dates for privacy screening; recording durations and signal data were not changed. The license is CC BY 4.0, matching the pinned source release, this README, and LICENSE.
+
+Source record: https://doi.org/10.6084/m9.figshare.33173546.v4

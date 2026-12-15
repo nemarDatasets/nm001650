@@ -1,0 +1,15 @@
+{
+  "InstitutionName": "Chongqing University",
+  "InstitutionDepartmentName": "Department of Neurology",
+  "Manufacturer": "eemagine Medical Imaging Solutions GmbH",
+  "ManufacturerModelName": "waveguard 32.ANT neuro EEGO",
+  "TaskName": "motorimagery",
+  "RecordingType": "Continuous",
+  "EEGPlacementScheme": "10-20 System",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 32,
+  "EEGReference": "CPz",
+  "EEGGround": "GNd",
+  "SoftwareFilter": "N/A"
+}

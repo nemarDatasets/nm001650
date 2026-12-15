@@ -1,0 +1,18 @@
+{
+  "Name": "A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "raw",
+  "Authors": [
+    "Zongchuan Yang",
+    "Xingyu Wen",
+    "Xin Zhang"
+  ],
+  "License": "CC BY 4.0",
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.33173546.v4",
+      "Version": "4"
+    }
+  ]
+}
