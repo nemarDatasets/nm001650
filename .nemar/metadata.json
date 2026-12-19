@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions",
-  "description": "A raw EEG dataset recorded from 30 participants performing a hybrid action observation and motor imagery task involving four classes of fine hand movements. Data were acquired with a 32-channel EEG system at 500 Hz across 8 blocks of 20 trials per condition (4800 trials in total), and are intended for decoding fine hand movement intentions in brain-computer interface research. The BIDS conversion contains 239 EDF recordings.",
-  "methods_description": "32-channel EEG was recorded at 500 Hz while participants performed action observation and motor imagery of fine hand movements, organized in 8 runs (blocks) of 20 trials. All participants gave written informed consent. Data are deposited as raw EDF without preprocessing.",
+  "description": "A raw EEG dataset from 30 participants recorded with 32 channels at 500 Hz during a hybrid action observation and motor imagery paradigm involving four classes of fine hand movements. Data comprise 239 recordings across 8 blocks of 20 trials per participant (4800 trials in total), intended for decoding fine hand movement intentions in brain-computer interface research. The dataset is a BIDS conversion of a Figshare deposit.",
+  "methods_description": "32-channel EEG was recorded at 500 Hz while participants performed action observation and motor imagery of fine hand movements, in 8 blocks of 20 trials each. Recordings were stored as EDF files, one per run, and converted to BIDS with raw signal data preserved and EDF header dates neutralized for privacy. All participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,15 +24,13 @@
       "term": "action observation"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "hand movement decoding"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -68,5 +66,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7dea99349b26d20f5e7a88c33b287749120bd09ca50576911fb855040280856b"
+  "source_hash": "6587da5507533ba8de49879b9100a1a786939fbf1312bf259483852e9eb33569"
 }
