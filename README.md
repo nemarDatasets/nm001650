@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001650-blue)](https://doi.org/10.82901/nemar.nm001650)
+
 # A hybrid action observation and motor imagery EEG dataset for decoding four-class fine hand movement intentions
 
 ## What this dataset is
