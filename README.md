@@ -26,7 +26,7 @@ Raw EEG BIDS dataset: A hybrid action observation and motor imagery EEG dataset 
 
 ## Ethics
 
-exempt: No IRB/ethics committee approval sentence found in Figshare record 33173546 nor in source files; record states only that all participants signed informed consent before data collection, healthy subjects, non-invasive EEG action observation/motor imagery - reported as absent
+Written informed consent is reported in the linked Figshare v4 record; formal IRB/ethics approval or exemption is not separately stated.
 
 Source: Figshare record 33173546 description states "All participants signed informed consent before data collection." No approving committee/IRB name or approval number found in record or linked files.
 
